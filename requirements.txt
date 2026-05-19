@@ -1,0 +1,10 @@
+pandas
+numpy
+librosa
+scikit-learn
+scipy
+fastapi
+uvicorn
+streamlit
+python-multipart
+soundfile
